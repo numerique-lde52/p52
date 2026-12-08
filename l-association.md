@@ -140,7 +140,7 @@ un détour sur les années écoulées en chiffres et en constat pour nos activit
 
 <div class="logo_container {{ logo_container_size }}">
 <a href="https://www.agglo-chaumont.fr/" target="_blank" >
-<img src="{{ "/img/partenaires/agglo-chaumont.png" | relative_url }}" class="img-fluid" alt="Logo agglomération de Chaumont" />
+<img src="{{ "/img/partenaires/logo-agglo-chaumont.png" | relative_url }}" class="img-fluid" alt="Logo agglomération de Chaumont" />
 </a>
 </div>
 
